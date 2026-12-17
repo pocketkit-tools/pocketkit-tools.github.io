@@ -2,8 +2,8 @@
 
 Local-first tools for the browser, the desktop, Notion and WordPress. Everything runs on your own machine: no uploads, no AI, no account.
 
-- **Website:** https://linkguard-tools.github.io/
-- **23 free browser tools:** https://linkguard-tools.github.io/tools/
+- **Website:** https://pocketkit-tools.github.io/
+- **23 free browser tools:** https://pocketkit-tools.github.io/tools/
 - **Contact:** pocketkit.support@gmail.com
 
 ## 23 free browser tools (nothing uploaded)
@@ -12,29 +12,29 @@ Each tool is one HTML file. Open it in a browser and the file you drop in is rea
 
 | Tool | What it does |
 |---|---|
-| [Arc sidebar viewer](https://linkguard-tools.github.io/tools/arc-sidebar-viewer/) | Preview Arc's `StorableSidebar.json` (or Chrome bookmark JSON / any bookmark HTML) and export Markdown, bookmark HTML or JSON |
-| [Screenshot redactor](https://linkguard-tools.github.io/tools/image-redactor/) | Hide names, avatars and amounts, then save PNG/JPEG |
-| [EXIF & GPS remover](https://linkguard-tools.github.io/tools/exif-remover/) | Show the location and camera data, save a copy without it |
-| [PII & secret scanner](https://linkguard-tools.github.io/tools/pii-scanner/) | Spot emails, cards, My Numbers and API keys in JSON or CSV |
-| [Password maker](https://linkguard-tools.github.io/tools/password-maker/) | Browser cryptography; passphrases and API key formats too |
-| [CSV inspector](https://linkguard-tools.github.io/tools/csv-inspector/) | Encoding, delimiter, column types, ragged rows, duplicates |
-| [QR code maker](https://linkguard-tools.github.io/tools/qr-maker/) | Offline, no watermark, PNG/SVG, Wi-Fi logins |
-| [Timestamp converter](https://linkguard-tools.github.io/tools/timestamp-converter/) | Unix, ISO 8601, UTC and JST side by side |
-| [SRT subtitle checker](https://linkguard-tools.github.io/tools/srt-checker/) | Characters per second, overlaps, line breaks |
-| [Audio silence checker](https://linkguard-tools.github.io/tools/audio-silence-checker/) | Where the silence is in audio or video, the totals, and the length after cutting |
-| [Loudness & true peak checker](https://linkguard-tools.github.io/tools/loudness-checker/) | Integrated LUFS, sample and true peak, crest factor and clipping, with the gap to YouTube, Spotify, Apple Podcasts and broadcast targets in dB |
-| [Markdown preview](https://linkguard-tools.github.io/tools/notion-markdown/) | Render Markdown and estimate Notion blocks |
-| [Text cleaner](https://linkguard-tools.github.io/tools/text-cleaner/) | Line breaks, duplicate lines, counts |
-| [Link cleaner](https://linkguard-tools.github.io/tools/link-cleaner/) | Strip UTM and tracking parameters |
-| [Tax & withholding calculator](https://linkguard-tools.github.io/tools/tax-calculator/) | 10% / 8%, rounding, withholding |
-| [Notion export inspector](https://linkguard-tools.github.io/tools/notion-export-inspector/) | Find broken links and relations before migrating |
-| [Notion CSV viewer](https://linkguard-tools.github.io/tools/notion-csv-viewer/) | Read and search an exported CSV as a table |
-| [X bookmark previewer](https://linkguard-tools.github.io/tools/x-bookmark-viewer/) | Open the official X archive's `bookmarks.js` (or like.js / tweets.js) in the browser: a timeline, keyword search, and the first 10 results as Markdown |
-| [Prompt variable tester](https://linkguard-tools.github.io/tools/prompt-tester/) | Paste a prompt with `{{variable}}` or `{{variable:default}}`: it builds the form, substitutes as you type, and counts characters, lines and approximate tokens |
-| [Invoice & receipt helper](https://linkguard-tools.github.io/tools/receipt-helper/) | Check a Japanese invoice T number (T + 13 digits) and its check digit, work the tax out of an amount either way, and build `date_client_amount.pdf` names in bulk |
-| [ZIP inspector](https://linkguard-tools.github.io/tools/zip-inspector/) | Open a distribution ZIP and see its contents, compression, names without the UTF-8 flag (the cause of mojibake on Windows), `__MACOSX`/`.DS_Store` junk, `.env`/`*.pem` keys, nested archives, duplicate names and CRC damage — nothing uploaded |
-| [Duplicate & capacity checker](https://linkguard-tools.github.io/tools/duplicate-checker/) | Pick a folder and list duplicate candidates, same-name files with different contents, the biggest files, folder sizes and zero-byte leftovers — nothing uploaded |
-| [Chat export → Markdown](https://linkguard-tools.github.io/tools/chat-exporter/) | Open a ChatGPT or Claude export (`conversations.json` or a single conversation), preview the threads and convert one at a time to Markdown with YAML front matter for Obsidian — code fences and TeX kept as written, nothing uploaded |
+| [Arc sidebar viewer](https://pocketkit-tools.github.io/tools/arc-sidebar-viewer/) | Preview Arc's `StorableSidebar.json` (or Chrome bookmark JSON / any bookmark HTML) and export Markdown, bookmark HTML or JSON |
+| [Screenshot redactor](https://pocketkit-tools.github.io/tools/image-redactor/) | Hide names, avatars and amounts, then save PNG/JPEG |
+| [EXIF & GPS remover](https://pocketkit-tools.github.io/tools/exif-remover/) | Show the location and camera data, save a copy without it |
+| [PII & secret scanner](https://pocketkit-tools.github.io/tools/pii-scanner/) | Spot emails, cards, My Numbers and API keys in JSON or CSV |
+| [Password maker](https://pocketkit-tools.github.io/tools/password-maker/) | Browser cryptography; passphrases and API key formats too |
+| [CSV inspector](https://pocketkit-tools.github.io/tools/csv-inspector/) | Encoding, delimiter, column types, ragged rows, duplicates |
+| [QR code maker](https://pocketkit-tools.github.io/tools/qr-maker/) | Offline, no watermark, PNG/SVG, Wi-Fi logins |
+| [Timestamp converter](https://pocketkit-tools.github.io/tools/timestamp-converter/) | Unix, ISO 8601, UTC and JST side by side |
+| [SRT subtitle checker](https://pocketkit-tools.github.io/tools/srt-checker/) | Characters per second, overlaps, line breaks |
+| [Audio silence checker](https://pocketkit-tools.github.io/tools/audio-silence-checker/) | Where the silence is in audio or video, the totals, and the length after cutting |
+| [Loudness & true peak checker](https://pocketkit-tools.github.io/tools/loudness-checker/) | Integrated LUFS, sample and true peak, crest factor and clipping, with the gap to YouTube, Spotify, Apple Podcasts and broadcast targets in dB |
+| [Markdown preview](https://pocketkit-tools.github.io/tools/notion-markdown/) | Render Markdown and estimate Notion blocks |
+| [Text cleaner](https://pocketkit-tools.github.io/tools/text-cleaner/) | Line breaks, duplicate lines, counts |
+| [Link cleaner](https://pocketkit-tools.github.io/tools/link-cleaner/) | Strip UTM and tracking parameters |
+| [Tax & withholding calculator](https://pocketkit-tools.github.io/tools/tax-calculator/) | 10% / 8%, rounding, withholding |
+| [Notion export inspector](https://pocketkit-tools.github.io/tools/notion-export-inspector/) | Find broken links and relations before migrating |
+| [Notion CSV viewer](https://pocketkit-tools.github.io/tools/notion-csv-viewer/) | Read and search an exported CSV as a table |
+| [X bookmark previewer](https://pocketkit-tools.github.io/tools/x-bookmark-viewer/) | Open the official X archive's `bookmarks.js` (or like.js / tweets.js) in the browser: a timeline, keyword search, and the first 10 results as Markdown |
+| [Prompt variable tester](https://pocketkit-tools.github.io/tools/prompt-tester/) | Paste a prompt with `{{variable}}` or `{{variable:default}}`: it builds the form, substitutes as you type, and counts characters, lines and approximate tokens |
+| [Invoice & receipt helper](https://pocketkit-tools.github.io/tools/receipt-helper/) | Check a Japanese invoice T number (T + 13 digits) and its check digit, work the tax out of an amount either way, and build `date_client_amount.pdf` names in bulk |
+| [ZIP inspector](https://pocketkit-tools.github.io/tools/zip-inspector/) | Open a distribution ZIP and see its contents, compression, names without the UTF-8 flag (the cause of mojibake on Windows), `__MACOSX`/`.DS_Store` junk, `.env`/`*.pem` keys, nested archives, duplicate names and CRC damage — nothing uploaded |
+| [Duplicate & capacity checker](https://pocketkit-tools.github.io/tools/duplicate-checker/) | Pick a folder and list duplicate candidates, same-name files with different contents, the biggest files, folder sizes and zero-byte leftovers — nothing uploaded |
+| [Chat export → Markdown](https://pocketkit-tools.github.io/tools/chat-exporter/) | Open a ChatGPT or Claude export (`conversations.json` or a single conversation), preview the threads and convert one at a time to Markdown with YAML front matter for Obsidian — code fences and TeX kept as written, nothing uploaded |
 
 ## 24 paid tools (bought once)
 
@@ -42,43 +42,43 @@ Desktop apps, Notion templates, a WordPress plugin and Chrome extensions. One-ti
 
 **Desktop apps (Windows / macOS / Linux, Python 3.10+)**
 
-- [ClipDeck](https://linkguard-tools.github.io/#clipdeck) — YouTube and X video saving, clip ranges, SRT subtitles
-- [KoeNote](https://linkguard-tools.github.io/#koenote) — Japanese transcription, SRT and meeting notes
-- [Notion Export Rescue](https://linkguard-tools.github.io/#notion-export-rescue) — turn a Notion export into clean Markdown and Obsidian files
-- [SubStyle](https://linkguard-tools.github.io/#substyle) — batch-format SRT subtitles, hand off ASS
-- [KotobaProof](https://linkguard-tools.github.io/#kotobaproof) — pre-delivery QA for translations and subtitles
-- [JournalSift](https://linkguard-tools.github.io/#journalsift) — 28 journal-entry tests and audit working papers
-- [Notion Relink Pro](https://linkguard-tools.github.io/#notion-relink-pro) — stable IDs and rebuilt relations for a Notion export
-- [QuietCut](https://linkguard-tools.github.io/#quietcut) — cut silence from audio/video and re-time SRT/VTT subtitles
-- [ArcVault](https://linkguard-tools.github.io/#arcvault) — export Arc's sidebar (spaces, folders, pinned tabs) as bookmark HTML, Markdown, JSON and CSV
-- [ClientPane](https://linkguard-tools.github.io/#clientpane) — turn a Notion export into one client portal HTML file (no guest seat)
-- [LoudNorm Studio](https://linkguard-tools.github.io/#loudnorm-studio) — two-pass EBU R128 loudness normalisation with a measured true peak (YouTube −14, podcast −16, broadcast −23 LUFS)
-- [XBookmark Vault](https://linkguard-tools.github.io/#xbookmark-vault) — X bookmarks, likes and posts into a searchable SQLite vault, with tags, notes and a self-contained HTML archive
-- [PromptShelf](https://linkguard-tools.github.io/#prompt-shelf) — a local prompt library: full-text search, `{{variables}}` with defaults and live preview, line-diff version history, JSON/Markdown export
-- [ReceiptSnap](https://linkguard-tools.github.io/#receipt-snap) — read Japanese and English receipt/invoice PDFs, name and file them by month, export CSV/TSV/JSON for the books (no OCR, no AI)
-- [PackSeal](https://linkguard-tools.github.io/#pack-seal) — inspect a folder before you ship it: leave out build junk, block `.env` and key files, repair names that break on other machines, and write a ZIP with a manifest, checksums and an HTML report (and inspect a ZIP someone sent you)
-- [ChatVault](https://linkguard-tools.github.io/#chatvault) — read a ChatGPT or Claude export and write it out as Markdown by project and month (YAML front matter for Obsidian), a self-contained searchable HTML archive, and JSON/CSV indexes; 100% local, trial writes 50 conversations per export
-- [TwinLens](https://linkguard-tools.github.io/#twin-lens) — find byte-identical files, quarantine the spare copies instead of deleting them (`_TwinLens_Quarantine/` + `manifest.json`), undo any move, see folder sizes and an HTML report (no deletes, ever)
+- [ClipDeck](https://pocketkit-tools.github.io/#clipdeck) — YouTube and X video saving, clip ranges, SRT subtitles
+- [KoeNote](https://pocketkit-tools.github.io/#koenote) — Japanese transcription, SRT and meeting notes
+- [Notion Export Rescue](https://pocketkit-tools.github.io/#notion-export-rescue) — turn a Notion export into clean Markdown and Obsidian files
+- [SubStyle](https://pocketkit-tools.github.io/#substyle) — batch-format SRT subtitles, hand off ASS
+- [KotobaProof](https://pocketkit-tools.github.io/#kotobaproof) — pre-delivery QA for translations and subtitles
+- [JournalSift](https://pocketkit-tools.github.io/#journalsift) — 28 journal-entry tests and audit working papers
+- [Notion Relink Pro](https://pocketkit-tools.github.io/#notion-relink-pro) — stable IDs and rebuilt relations for a Notion export
+- [QuietCut](https://pocketkit-tools.github.io/#quietcut) — cut silence from audio/video and re-time SRT/VTT subtitles
+- [ArcVault](https://pocketkit-tools.github.io/#arcvault) — export Arc's sidebar (spaces, folders, pinned tabs) as bookmark HTML, Markdown, JSON and CSV
+- [ClientPane](https://pocketkit-tools.github.io/#clientpane) — turn a Notion export into one client portal HTML file (no guest seat)
+- [LoudNorm Studio](https://pocketkit-tools.github.io/#loudnorm-studio) — two-pass EBU R128 loudness normalisation with a measured true peak (YouTube −14, podcast −16, broadcast −23 LUFS)
+- [XBookmark Vault](https://pocketkit-tools.github.io/#xbookmark-vault) — X bookmarks, likes and posts into a searchable SQLite vault, with tags, notes and a self-contained HTML archive
+- [PromptShelf](https://pocketkit-tools.github.io/#prompt-shelf) — a local prompt library: full-text search, `{{variables}}` with defaults and live preview, line-diff version history, JSON/Markdown export
+- [ReceiptSnap](https://pocketkit-tools.github.io/#receipt-snap) — read Japanese and English receipt/invoice PDFs, name and file them by month, export CSV/TSV/JSON for the books (no OCR, no AI)
+- [PackSeal](https://pocketkit-tools.github.io/#pack-seal) — inspect a folder before you ship it: leave out build junk, block `.env` and key files, repair names that break on other machines, and write a ZIP with a manifest, checksums and an HTML report (and inspect a ZIP someone sent you)
+- [ChatVault](https://pocketkit-tools.github.io/#chatvault) — read a ChatGPT or Claude export and write it out as Markdown by project and month (YAML front matter for Obsidian), a self-contained searchable HTML archive, and JSON/CSV indexes; 100% local, trial writes 50 conversations per export
+- [TwinLens](https://pocketkit-tools.github.io/#twin-lens) — find byte-identical files, quarantine the spare copies instead of deleting them (`_TwinLens_Quarantine/` + `manifest.json`), undo any move, see folder sizes and an HTML report (no deletes, ever)
 
 **Notion**
 
-- [LIFE IS RPG](https://linkguard-tools.github.io/#life-is-rpg) — gamified Notion life OS v2.1: one-tap checkboxes, Lv.1 start, 11 databases with the backstage ones kept on a settings page, bosses and titles, 8 themes (EN + JA), no AI
+- [LIFE IS RPG](https://pocketkit-tools.github.io/#life-is-rpg) — gamified Notion life OS v2.1: one-tap checkboxes, Lv.1 start, 11 databases with the backstage ones kept on a settings page, bosses and titles, 8 themes (EN + JA), no AI
 
 **WordPress**
 
-- [InvoiceKit](https://linkguard-tools.github.io/#invoicekit) — qualified invoices, delivery notes and receipts for WooCommerce
+- [InvoiceKit](https://pocketkit-tools.github.io/#invoicekit) — qualified invoices, delivery notes and receipts for WooCommerce
 
 **Chrome extensions**
 
-- [Link Guard](https://linkguard-tools.github.io/#link-guard) — monitor and bulk-fix broken links in YouTube descriptions
-- [Notion Clip Pro](https://linkguard-tools.github.io/#notion-clip-pro) — keep the whole page body when clipping to Notion
-- [CommentScope for YouTube](https://linkguard-tools.github.io/#commentscope) — search every comment, export CSV
-- [TweetClean Pro](https://linkguard-tools.github.io/#tweetclean) — bulk-delete and clean up past X posts
-- [XVideo One](https://linkguard-tools.github.io/#xvideo-one) — one-click saving of X videos and GIFs
+- [Link Guard](https://pocketkit-tools.github.io/#link-guard) — monitor and bulk-fix broken links in YouTube descriptions
+- [Notion Clip Pro](https://pocketkit-tools.github.io/#notion-clip-pro) — keep the whole page body when clipping to Notion
+- [CommentScope for YouTube](https://pocketkit-tools.github.io/#commentscope) — search every comment, export CSV
+- [TweetClean Pro](https://pocketkit-tools.github.io/#tweetclean) — bulk-delete and clean up past X posts
+- [XVideo One](https://pocketkit-tools.github.io/#xvideo-one) — one-click saving of X videos and GIFs
 
 ## This repository
 
-The site behind https://linkguard-tools.github.io/, published with GitHub Pages from `main`:
+The site behind https://pocketkit-tools.github.io/, published with GitHub Pages from `main`:
 
 - `index.html` — the store page (24 paid tools and 23 free tools, both languages)
 - `tools/` — the 23 free browser tools and their index
@@ -89,5 +89,5 @@ No build step: what is in `main` is what is served.
 
 ---
 
-PocketKit — 日本語の紹介は https://linkguard-tools.github.io/ にあります。
+PocketKit — 日本語の紹介は https://pocketkit-tools.github.io/ にあります。
 Notion is a trademark of Notion Labs, Inc. Not affiliated with Notion.
